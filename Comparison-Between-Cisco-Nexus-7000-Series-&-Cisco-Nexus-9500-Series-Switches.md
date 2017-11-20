@@ -26,4 +26,4 @@
 <p style="text-align: center;"><img class="aligncenter size-full wp-image-84" src="http://mikowang405.mblog.my/wp-content/uploads/sites/182/2017/10/10G-structured-cabling-.jpg" alt="10G-structured-cabling-" width="600" height="239" /></p>
 
 <div><strong><big>Conclusion</big></strong></div>
-<p style="text-align: justify;">This article covers the comparison between Cisco Nexus 7000 series and Cisco Nexus 9500 Series switches. And also some optics solution from FS.COM has been recommended for your reference. Besides above optics, FS.COM also provide compatible transceivers and various patch cables for both Nexus 7000 and 9500. For more information, please visit www.fs.com.</p>
+<p style="text-align: justify;">This article covers the comparison between Cisco Nexus 7000 series and Cisco Nexus 9500 Series switches. And also some optics solution from FS.COM has been recommended for your reference. Besides above optics, FS.COM also provide compatible transceivers and various patch cables for both Nexus 7000 and 9500. </p>
